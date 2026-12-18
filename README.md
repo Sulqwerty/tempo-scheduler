@@ -2,6 +2,10 @@
 
 Tempo Scheduler is a Windows desktop app for creating and managing scheduled tasks. It registers schedules with Windows Task Scheduler, so tasks can run even after Tempo Scheduler is closed.
 
+## Preview
+
+![Tempo Scheduler application preview](assets/tempo-preview.jpg)
+
 ## Features
 
 - Schedule `.exe` and `.bat` programs, or `.dll` files with a compatible `rundll32` entry point.
