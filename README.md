@@ -22,7 +22,7 @@ Tempo Scheduler is a Windows desktop app for creating and managing scheduled tas
 - [Node.js](https://nodejs.org/) and npm
 - [Rust](https://www.rust-lang.org/tools/install) (stable toolchain)
 - Microsoft C++ Build Tools with the **Desktop development with C++** workload
-- Microsoft Edge WebView2 Runtime
+- [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section)
 
 WebView2 is included with Windows 10 version 1803 and later and Windows 11. Windows 10/11 is recommended. Windows 7 compatibility has not been verified for this application and may depend on the WebView2 runtime available on that system. See the [Tauri Windows prerequisites](https://v2.tauri.app/start/prerequisites/) for current setup details.
 
